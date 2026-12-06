@@ -9,7 +9,7 @@ Submission by **Adhya Sharma** for problem 3, "IAM Permissions Explorer: design 
 | Problem statement and user persona | [1-problem-statement-and-persona.md](1-problem-statement-and-persona.md) |
 | Write-up (features, prioritization, success metrics), max 1 page | [2-write-up.md](2-write-up.md) |
 | Bonus: development action items for the dev team | [3-dev-action-items.md](3-dev-action-items.md) |
-| Figma wireframes (3 screens with annotations) | Figma link: **to be added** |
+| Figma wireframes (3 screens with annotations) | Figma link: [**to be added** ](https://www.figma.com/design/Vn0GTgjVwIEsDpWuiCMP5g/Untitled?node-id=0-1&p=f&t=mzJSmQwweq0RF5Kd-0)|
 
 ## Summary
 
